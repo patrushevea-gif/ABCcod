@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rossilber Leadership Pulse — ABC × Смыслы</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+    <header class="topbar glass">
+      <div>
+        <p class="eyebrow">Rossilber • Leadership Intelligence</p>
+        <h1>ABC × Смыслы — Оценка руководителя</h1>
+      </div>
+      <div class="mission muted">
+        <p><strong>Миссия:</strong> инновационные покрытия для защиты, ценности и комфорта.</p>
+        <p><strong>Видение:</strong> мировой эталон в сфере защитных покрытий.</p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel glass controls">
+        <h2>Профиль руководителя</h2>
+        <p class="muted">Задайте оценки по шкале 0–100 для формирования боевого отчета.</p>
+        <div class="grid-2" id="abc-controls"></div>
+        <h3>Смыслы компании</h3>
+        <div class="grid-2" id="meaning-controls"></div>
+      </section>
+
+      <section class="panel glass summary">
+        <h2>Executive summary</h2>
+        <div class="kpi-row">
+          <div class="kpi"><span>Гармония профиля</span><strong id="harmony">0%</strong></div>
+          <div class="kpi"><span>Риск выгорания</span><strong id="burnout">0%</strong></div>
+          <div class="kpi"><span>Риск токсичности</span><strong id="toxicity">0%</strong></div>
+        </div>
+        <div class="archetype-card">
+          <p class="eyebrow">Архетип и совместимость с ценностями</p>
+          <h3 id="archetype">—</h3>
+          <p id="archetype-text" class="muted">—</p>
+        </div>
+      </section>
+
+      <section class="panel glass chart-panel">
+        <h2>ABC-радар</h2>
+        <svg id="radar" viewBox="0 0 360 360" aria-label="ABC Radar"></svg>
+      </section>
+
+      <section class="panel glass chart-panel">
+        <h2>Тепловая карта смыслов</h2>
+        <div id="heatmap" class="heatmap"></div>
+      </section>
+
+      <section class="panel glass full">
+        <h2>Риски и влияние на KPI</h2>
+        <canvas id="kpiChart" width="1000" height="260"></canvas>
+      </section>
+
+      <section class="panel glass full report">
+        <div class="report-head">
+          <h2>Конкретный отчет для решения</h2>
+          <div class="actions-row">
+            <button id="generateReport" class="btn">Сформировать отчет</button>
+            <button id="downloadReport" class="btn btn-secondary">Скачать .txt</button>
+          </div>
+        </div>
+        <div id="reportOutput" class="report-output"></div>
+      </section>
+    </main>
+
+    <footer class="footer muted">Версия: готово для пилота (1 руководитель → 1 отчет).</footer>
+    <script src="app.js"></script>
+  </body>
+</html>
